@@ -68,8 +68,14 @@ h2 {
   100% { opacity: 1; }
 }
 
-#mapContainer,
-.map-container {
+#mapContainer {
+  position: absolute;
+  inset: 0;
+}
+
+/* The map element gets mapbox-gl's .mapboxgl-map class, whose `position: relative` loads after
+   this file and would collapse the map to 0 px tall (a blank map). The id makes this rule win. */
+#mapContainer > .map-container {
   position: absolute;
   inset: 0;
 }

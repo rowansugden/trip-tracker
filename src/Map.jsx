@@ -35,7 +35,9 @@ export function Map({ activities, center, zoom }) {
     });
     mapRef.current = map;
     map.addControl(new mapboxgl.NavigationControl(), "top-right");
-    map.on("load", () => {
+    // "style.load" fires once the style is ready, without waiting for every tile ("load" does),
+    // so roads are hidden and routes drawn sooner, even on slow connections.
+    map.once("style.load", () => {
       for (const layer of map.getStyle().layers) {
         if (HIDDEN_LAYERS.test(layer.id)) map.setLayoutProperty(layer.id, "visibility", "none");
       }

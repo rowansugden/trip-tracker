@@ -12,20 +12,20 @@ export const DATA_BASE_URL = "https://rowansugden.github.io/my-strava-public";
 
 export const TRIPS = [
   {
-    slug: "scotland",
-    view: "scotland",
-    name: "Scotland Trip",
+    slug: "nc500",
+    view: "nc500",
+    name: "NC500",
     dates: "Aug 2026",
-    heading: "Rowan's most recent Scotland Trip location:",
+    heading: "Rowan's most recent NC500 location:",
     center: [-4.5, 57.5], // initial map view, [lng, lat], before flying to the latest location
     zoom: 6,
   },
   {
-    slug: "europe",
-    view: "europe",
-    name: "Europe Cycle",
+    slug: "rhine",
+    view: "rhine",
+    name: "Rhine",
     dates: "Aug–Sep 2022",
-    heading: "Rowan is currently cycling through:",
+    heading: "Rowan's most recent Rhine location:",
     center: [4.5, 49.5],
     zoom: 5,
   },

@@ -6,8 +6,8 @@ Maps of Rowan's cycle trips, one page per trip, showing every ride's route, the 
 
 | Trip | Page |
 |---|---|
-| Scotland Trip (Aug 2026) | https://rowansugden.github.io/trip-tracker/scotland/ |
-| Europe Cycle (Aug–Sep 2022) | https://rowansugden.github.io/trip-tracker/europe/ |
+| NC500 (Aug 2026) | https://rowansugden.github.io/trip-tracker/nc500/ |
+| Rhine (Aug–Sep 2022) | https://rowansugden.github.io/trip-tracker/rhine/ |
 | Land's End to John o' Groats (Jun 2022) | https://rowansugden.github.io/trip-tracker/lejog/ |
 
 It replaces three near-identical Create React App sites on Firebase Hosting:
@@ -22,7 +22,7 @@ It's based on the Scotland Trip version: satellite map with place names, roads h
 ```mermaid
 flowchart LR
     ds["my-strava-dataset (private)<br/>views.toml: one view per trip"]
-    pub[("my-strava-public (GitHub Pages)<br/>lejog.json · europe.json · scotland.json")]
+    pub[("my-strava-public (GitHub Pages)<br/>lejog.json · rhine.json · nc500.json")]
     site["trip-tracker (GitHub Pages)<br/>/trip-tracker/&lt;trip&gt;/"]
     mapbox["Mapbox<br/>satellite map"]
     geo["Geoapify<br/>place name"]
