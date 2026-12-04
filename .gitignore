@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.DS_Store
+
+# Local Mapbox / Geoapify keys for `npm run dev`. In GitHub Actions they come from repo secrets.
+.env.local
+.env.*.local

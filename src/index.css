@@ -1,0 +1,95 @@
+html,
+body,
+#root {
+  padding: 0;
+  margin: 0;
+  height: 100%;
+  height: -webkit-fill-available;
+}
+
+body {
+  font-family: "Roboto", "Helvetica", "Arial", sans-serif;
+  color: #eee;
+  background-color: black;
+}
+
+a {
+  color: #ff0;
+}
+
+.muted {
+  color: rgba(255, 255, 255, 0.5);
+}
+
+/* ---------------------------------------------------------------- trip page */
+
+#siteContainer {
+  height: 100%;
+  height: -webkit-fill-available;
+  display: flex;
+  flex-direction: column;
+}
+
+#siteHeader {
+  background-color: #111;
+  text-align: center;
+  padding: 0 20px;
+}
+
+h2 {
+  margin: 12px 0;
+}
+
+#siteFooter {
+  background-color: #111;
+  text-align: center;
+  padding: 6px 20px;
+}
+
+#tripStats {
+  margin: 0;
+  font-size: 0.75rem;
+  color: rgba(255, 255, 255, 0.5);
+}
+
+#siteContent {
+  flex: 1;
+  background-color: #222;
+  position: relative;
+  width: 100%;
+  height: 100%;
+  animation: fadeIn ease 3s 1 forwards;
+}
+
+@keyframes fadeIn {
+  0% { opacity: 0; }
+  30% { opacity: 0.1; }
+  60% { opacity: 0.5; }
+  100% { opacity: 1; }
+}
+
+#mapContainer,
+.map-container {
+  position: absolute;
+  inset: 0;
+}
+
+.marker {
+  display: block;
+  border: none;
+  border-radius: 50%;
+  padding: 0;
+}
+
+/* ---------------------------------------------------------------- home page */
+
+#home {
+  max-width: 40em;
+  margin: 0 auto;
+  padding: 2em 1.5em;
+}
+
+#home li {
+  margin: 0.6em 0;
+  font-size: 1.15rem;
+}
