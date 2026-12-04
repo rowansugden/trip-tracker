@@ -10,7 +10,7 @@ Maps of Rowan's cycle trips, one page per trip, showing every ride's route, the 
 | Rhine (Aug–Sep 2022) | https://rowansugden.github.io/trip-tracker/rhine/ |
 | Land's End to John o' Groats (Jun 2022) | https://rowansugden.github.io/trip-tracker/lejog/ |
 
-It replaces three near-identical Create React App sites on Firebase Hosting:
+It replaces three near-identical Create React App sites that were on Firebase Hosting. Their Firebase projects were shut down on 2026-12-04, so those URLs no longer work. The code is still in `~/Projects/_RowanOnline/rowanspage/`:
 - `rowanspage/Lejog/app` (strava-dashboard-17504.web.app)
 - `rowanspage/EuropeCycle/app` (europe-cycle.web.app)
 - `rowanspage/ScotlandTrip` (scotland-trip-48e7e.web.app)
